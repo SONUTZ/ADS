@@ -1,0 +1,145 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body{
+margin:0;
+overflow:hidden;
+font-family:Arial,sans-serif;
+}
+
+.banner{
+
+width:728px;
+height:90px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 20px;
+
+background:linear-gradient(
+90deg,
+#FFD54F,
+#FFB300
+);
+
+border-radius:8px;
+
+box-sizing:border-box;
+
+}
+
+.left{
+
+display:flex;
+flex-direction:column;
+}
+
+.title{
+
+font-size:32px;
+font-weight:bold;
+
+color:white;
+
+text-shadow:
+2px 2px #ff5722,
+4px 4px rgba(0,0,0,.2);
+
+}
+
+.subtitle{
+
+font-size:14px;
+color:#5d3300;
+
+}
+
+.button{
+
+background:#ff5722;
+
+color:white;
+
+padding:10px 18px;
+
+border-radius:25px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.pizza{
+
+font-size:50px;
+animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="banner">
+
+<div class="left">
+
+<div class="title">
+Liam's Pizza Lab
+</div>
+
+<div class="subtitle">
+🍕 Sabor que enamora
+</div>
+
+</div>
+
+<div class="pizza">
+🍕
+</div>
+
+<a class="button" href="#">
+Ordenar ahora
+</a>
+
+</div>
+
+</body>
+
+</html>
+```
